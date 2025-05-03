@@ -1,4 +1,4 @@
- Explicación de las anotaciones:
+##  **Explicación de las anotaciones:**
 @Data: genera automáticamente getters, setters, toString, equals y hashCode.
 
 @NoArgsConstructor: genera el constructor vacío, esencial para Abstract Factory.
